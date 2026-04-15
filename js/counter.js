@@ -1,0 +1,88 @@
+const counterDiv = document.getElementById("count1");
+const increaseButton1 = document.getElementById("increaseBtn1");
+
+let count = 0;
+
+increaseButton1.addEventListener("click", function () {
+  count++;
+  counterDiv.textContent = count;
+});
+
+// STEP 2:INCREMENT AND DECREMENT,REST
+let count2 = 0;
+const countDisplay2 = document.getElementById("count2");
+const incrementbutt = document.getElementById("increaseBtn2")
+
+incrementbutt.addEventListener("click", function () {
+  count2++;
+  countDisplay2.textContent = count2;
+});
+
+// Decrement button
+
+const decrementbutt = document.getElementById("decreaseBtn2")
+
+decrementbutt.addEventListener("click", function () {
+  count2--;
+  countDisplay2.textContent = count2;
+});
+
+// Reset button
+document.getElementById("resetBtn2").addEventListener("click", function () {
+  count2 = 0;
+  countDisplay2.textContent = count2;
+});
+
+// STEP 3 : MIN & MAX LIMITS
+
+let count3 = 0;
+const min3 = 0;
+const max3 = 20;
+
+const countDisplay3 = document.getElementById("count3");
+const increaseBtn3 = document.getElementById("increaseBtn3");
+const decreaseBtn3 = document.getElementById("decreaseBtn3");
+
+increaseBtn3.addEventListener("click", function () {
+  if (count3 < max3) {
+    count3++;
+    countDisplay3.textContent = count3;
+  }
+});
+
+decreaseBtn3.addEventListener("click", function () {
+  if (count3 > min3) {
+    count3--;
+    countDisplay3.textContent = count3;
+  }
+});
+
+
+
+let count4 = 0;
+let timer = null;
+
+const countDisplay4 = document.getElementById("count4"); 
+const startCount = document.getElementById("startBtn"); 
+const stopCount = document.getElementById("stopBtn"); 
+
+
+startCount.addEventListener("click", function(){
+  if(timer !==null) return;
+
+  timer = setInterval(function(){
+    count4++;
+    countDisplay4.textContent = count4;
+  }, 1000);
+});
+
+
+stopCount.addEventListener("click", function(){
+  clearInterval(timer);
+  timer = null;
+});
+
+
+
+
+

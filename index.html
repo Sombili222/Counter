@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    
+    <!-- BASIC INCREMENT -->
+    <section class="step step1">
+      <h2>Step 1: Basic Increment</h2>
+      <p>Click the + button to increment the counter.</p>
+      <div class="counter-display" id="count1">0</div>
+      <button id="increaseBtn1">+</button>
+    </section>
+
+    <!-- INCREMENT AND DECREMENT -->
+    <section class="step step2">
+      <h2>Step 2: Increment and Decrement</h2>
+      <p>
+        Click the + button to increment the counter and - button to decrement
+        the counter.
+      </p>
+      <div id="count2" class="counter-display">0</div>
+      <button id="increaseBtn2">+</button>
+      <button id="decreaseBtn2">-</button>
+      <button id="resetBtn2">Reset</button>
+    </section>
+
+    <!-- STEP3 : MIN AND MAX LIMITS -->
+    <section>
+      <h2>Step 3: Min and Max Limit</h2>
+      <p>Count is restricted between 0 and 20</p>
+
+      <div class="counter-display" id="count3">0</div>
+      <button id="increaseBtn3">+</button>
+      <button id="decreaseBtn3">-</button>
+    </section>
+
+    <!-- step 4: Auto Increment and Stop -->
+    <section>
+        <h2>step 4: Auto Increment and Stop</h2>
+        <p>Click the start button to start counting automatically and the stop button to stop</p>
+
+        <div class="counter-display" id="count4">0</div>
+        <button id="startBtn">START</button>
+        <button id="stopBtn">STOP</button>
+    </section>
+    
+    <script src="/js/counter.js"></script>
+</body>
+</html>
